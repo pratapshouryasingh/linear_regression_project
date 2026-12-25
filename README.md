@@ -142,7 +142,7 @@ Linear-Regression/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/pratapshouryasingh/linear_regression_project.git
 cd Linear-Regression
 ```
 
