@@ -114,4 +114,82 @@ The performance difference between the three models was negligible.
 | Ridge Regression | 0.6476 | 0.0114 |
 | Lasso Regression | 0.6473 | 0.0110 |
 
-GridSearchCV was used to tune
+GridSearchCV was used to tune the Ridge regularization parameter.
+
+Best parameter:
+
+`alpha = 1.0`
+
+## Project Structure
+
+```text
+Linear-Regression/
+│
+├── data/
+│   └── housing.csv
+│
+├── notebooks/
+│   └── house_price_prediction.ipynb
+│
+├── models/
+│   └── house_price_ridge.pkl
+│
+└── README.md
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone <your-repository-url>
+cd Linear-Regression
+```
+
+Install dependencies:
+
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn joblib jupyter
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open the notebook in the `notebooks/` directory and execute the cells.
+
+## Key Learnings
+
+- Building an end-to-end regression pipeline.
+- Handling missing numerical values.
+- Encoding categorical variables.
+- Feature scaling and preprocessing.
+- Training and comparing regression algorithms.
+- Understanding overfitting and generalization.
+- Performing residual analysis.
+- Applying regularization.
+- Cross-validation and hyperparameter tuning.
+- Saving trained models using Joblib.
+
+## Limitations
+
+- The dataset contains house values capped at $500,000, which affects predictions at the upper end.
+- The linear models may not capture complex nonlinear relationships.
+- The model achieves an R² score of approximately 0.625 on the test set.
+- More advanced models and feature engineering may improve predictive performance.
+
+## Future Improvements
+
+- Experiment with Decision Tree and Random Forest Regressors.
+- Implement Gradient Boosting and XGBoost.
+- Explore additional feature engineering.
+- Compare nonlinear regression approaches.
+- Deploy the trained model using FastAPI.
+
+---
+
+**Project Status:** Completed
+
+**Category:** Supervised Machine Learning – Regression
