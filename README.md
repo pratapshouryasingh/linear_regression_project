@@ -143,7 +143,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/pratapshouryasingh/linear_regression_project.git
-cd Linear-Regression
+cd linear_regression_project
 ```
 
 Install dependencies:
